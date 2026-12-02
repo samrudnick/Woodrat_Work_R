@@ -164,7 +164,7 @@ woodrat_hifiandhic.asm.hic.hap2.p_ctg.gfa
 
 #!/bin/bash
 
-#SBATCH --job-name=gfa
+#SBATCH --job-name=gfa1
 #SBATCH --partition=highmem
 #SBATCH --qos=cpu
 #SBATCH --nodes=1
@@ -192,7 +192,7 @@ gfastats \
 
 #!/bin/bash
 
-#SBATCH --job-name=stats
+#SBATCH --job-name=stats2
 #SBATCH --partition=highmem
 #SBATCH --qos=cpu
 #SBATCH --nodes=1
@@ -220,7 +220,7 @@ gfastats \
 
 #!/bin/bash
 
-#SBATCH --job-name=stats
+#SBATCH --job-name=stats3
 #SBATCH --partition=highmem
 #SBATCH --qos=cpu
 #SBATCH --nodes=1
@@ -567,7 +567,6 @@ LB=WOODRAT \
 SM=WOODRAT \ 
 PL=ILLUMINA \
 PU=none \
-
 
 
   
