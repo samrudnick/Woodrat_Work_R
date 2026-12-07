@@ -506,7 +506,7 @@ samtools view -h Raw_WOODRAT_TRIMMED_R_2.bam | perl filter_five_end.pl | samtool
 echo "### Step 3A: Pair reads & mapping quality filter"
 perl two_read_bam_combiner.pl filt_WOODRAT_TRIMMED_R_1.bam filt_WOODRAT_TRIMMED_R_2.bam samtools 10 | samtools view -bS -t woodrat_hap1.fasta.fai - | samtools sort -@ 12 -o Woodrat_hap1.bam -
   
-  echo "### Step 3.B: Add read group"
+echo "### Step 3.B: Add read group"
 picard AddOrReplaceReadGroups INPUT=Woodrat_hap1.bam OUTPUT=3B_Woodrat_hap1.bam ID=WOODRAT_batch1 LB=WOODRAT SM=WOODRAT PL=ILLUMINA PU=none
 ###############################################################################################################################################################
 ###                                           How to Accommodate Technical Replicates                                                                       ###
@@ -618,9 +618,9 @@ echo "Finished Mapping Pipeline through Duplicate Removal"
 
 # echo "Finished Mapping Pipeline through merging Biological Replicates"
 
+#---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
-
-
+#YAHS
 
 
 
